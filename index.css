@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  margin: 5ch;
+  padding: 1ch;
+  height: 80vh;
+}
+
+button {
+  min-width: 4rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  padding: 1ch;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+  margin-bottom: 2ch;
+}
+
+#bank-form {
+  margin-bottom: 5ch;
+}
+
+#bank-box,
+#odds-box,
+#evens-box {
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-top: 2ch;
+}
